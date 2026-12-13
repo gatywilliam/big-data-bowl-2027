@@ -1,4 +1,6 @@
-# Northwestern MLDS 400 Final Project
+# Big Data Bowl 2027
+
+This repository is a continuation of [a project completed for Northwestern University's MLDS 400 class](https://github.com/gatywilliam/numlds-400-final-project). 
 
 Our project for the [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027).
 
